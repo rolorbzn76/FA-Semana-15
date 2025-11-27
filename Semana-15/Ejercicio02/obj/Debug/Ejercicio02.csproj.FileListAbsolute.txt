@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\Semana-15\Semana-15\Ejercicio02\bin\Debug\Ejercicio02.exe.config
+C:\Users\UPN\Desktop\Semana-15\Semana-15\Ejercicio02\bin\Debug\Ejercicio02.exe
+C:\Users\UPN\Desktop\Semana-15\Semana-15\Ejercicio02\bin\Debug\Ejercicio02.pdb
+C:\Users\UPN\Desktop\Semana-15\Semana-15\Ejercicio02\obj\Debug\Ejercicio02.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Semana-15\Semana-15\Ejercicio02\obj\Debug\Ejercicio02.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Semana-15\Semana-15\Ejercicio02\obj\Debug\Ejercicio02.exe
+C:\Users\UPN\Desktop\Semana-15\Semana-15\Ejercicio02\obj\Debug\Ejercicio02.pdb
+C:\Users\UPN\Desktop\Semana-15\Semana-15\Ejercicio02\obj\Debug\Ejercicio02.exe.config
